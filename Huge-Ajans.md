@@ -1,0 +1,5 @@
+![Huge Ajans](https://scontent-frt3-1.xx.fbcdn.net/v/t1.0-9/14232570_484969418379768_484781201518491670_n.png?oh=865a36de866f26a8e06c929ace814a62&oe=58461D16)``
+
+# > Huge Ajans wiki sayfasına hoş geldiniz. 
+
+**Öncelikle merak edilen soru "Huge" ne demek. "Huge" Türkçe anlamı "Kocaman, Devasa, Muazzam, Olağanüstü" demektir. E tabi bu kadar güzel anlamlar taşıyan bir ajansın ne kadar muazzam ve olağanüstü işleri başarabileceğinide tahmin edebilirsiniz. Sektörde kendimizi firmaların Kurumsal Kimlik (Logo, Kartvizit, Zarf, Antedli kağıt, Broşür, Katoloğ, Fatura) çalışmalarının yanı sıra, Dijital baskı, Totem - tabela konusundada müşterilerine tasarım ve üretim imkanı sunmaktadir. Online olarak çalışan ajansın "EnPara" da olduğu gibi masrafları en aza indirerek maliyetlerin azaltılması ve işin daha çüzzi miktarlara indirgenmesine olanak sağlanmaya çalışılmaktadır. **
